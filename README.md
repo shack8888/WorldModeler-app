@@ -19,12 +19,12 @@ A free tool for building Roblox maps: paint the ground, place parts (small block
 
 1. はじめの窓で「まっさら」か 見本の「夜の縁日の神社」を選びます。
 2. 地面をぬり、下の列から部品を選んで置きます。ブロックモデラーで作った `.blockmodel` も「＋」で部品にできます。
-3. 「保存」で `.blockmap`（あとで続きを作れる形）に、「Roblox へ書き出す」で `.rbxmx` にします。
+3. 「保存」で `.blockmap`（あとで続きを作れる形）に、「Roblox へ書き出す」で `.rbxmx` にします。昼／夜の となりの「ぽっち」を押すと、地面と 光らない ブロックに Roblox の ぽっち（でこぼこ）が付き、書き出しにも 入ります。
 4. Roblox Studio で エクスプローラーの Workspace を右クリック →「挿入」→「Robloxモデルをインポート」で `.rbxmx` を選ぶと、マップが入ります（窓に ドラッグしても入ります）。
 
 1. In the first window, choose "Blank" or the sample "Shrine festival at night".
 2. Paint the ground, pick parts from the bar at the bottom and place them. A `.blockmodel` made with BlockModeler becomes a part with "＋".
-3. "Save" writes a `.blockmap` (to keep working on it later). "Export to Roblox" writes a `.rbxmx`.
+3. "Save" writes a `.blockmap` (to keep working on it later). "Export to Roblox" writes a `.rbxmx`. The "Studs" button next to day/night puts the Roblox stud bumps on the ground and on every block that does not glow, and the export keeps them.
 4. In Roblox Studio, right-click Workspace in the Explorer, choose "Insert" → "Import Roblox Model" and pick the `.rbxmx` (or drag it into the window).
 
 ## AI とつなぐ（MCP） / Connect AI (MCP)
